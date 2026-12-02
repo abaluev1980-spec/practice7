@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/
+tmp/
+results/repeat/
+results/smoke*/
+results/inference_check/
+results/linux-smoke/
+results/reproducibility_before.json
+*.log
