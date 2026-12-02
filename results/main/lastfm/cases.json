@@ -1,0 +1,1260 @@
+[
+  {
+    "history": [
+      {
+        "categories": [
+          "electronic",
+          "indie",
+          "instrumental"
+        ],
+        "item_id": "3707",
+        "rating": 2822.0,
+        "title": "Ratatat",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "chillout",
+          "downtempo",
+          "hip-hop"
+        ],
+        "item_id": "6046",
+        "rating": 2282.0,
+        "title": "Nujabes",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "alternative",
+          "beastie boys",
+          "hip-hop"
+        ],
+        "item_id": "605",
+        "rating": 1428.0,
+        "title": "Beastie Boys",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "classic rock",
+          "hard rock",
+          "rock"
+        ],
+        "item_id": "1412",
+        "rating": 1359.0,
+        "title": "Led Zeppelin",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "alternative",
+          "alternative rock",
+          "indie"
+        ],
+        "item_id": "2572",
+        "rating": 1323.0,
+        "title": "Minus the Bear",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "alternative",
+          "progressive metal",
+          "progressive rock"
+        ],
+        "item_id": "1131",
+        "rating": 1250.0,
+        "title": "Tool",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "ambient",
+          "drone",
+          "instrumental"
+        ],
+        "item_id": "6159",
+        "rating": 1214.0,
+        "title": "Eluvium",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "classic rock",
+          "progressive rock",
+          "psychedelic rock"
+        ],
+        "item_id": "163",
+        "rating": 1207.0,
+        "title": "Pink Floyd",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "electronic",
+          "indie",
+          "space rock"
+        ],
+        "item_id": "6182",
+        "rating": 986.0,
+        "title": "Grandaddy",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "post-metal",
+          "post-rock",
+          "sludge"
+        ],
+        "item_id": "769",
+        "rating": 985.0,
+        "title": "Isis",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "alternative",
+          "canadian",
+          "seen live"
+        ],
+        "item_id": "433",
+        "rating": 949.0,
+        "title": "Broken Social Scene",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "alternative rock",
+          "rock",
+          "stoner rock"
+        ],
+        "item_id": "226",
+        "rating": 935.0,
+        "title": "Queens of the Stone Age",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "downtempo",
+          "electronic",
+          "hip-hop"
+        ],
+        "item_id": "1943",
+        "rating": 801.0,
+        "title": "Flying Lotus",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "canadian",
+          "female vocalists",
+          "indie"
+        ],
+        "item_id": "1632",
+        "rating": 773.0,
+        "title": "Metric",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "ambient",
+          "aphex twin",
+          "idm"
+        ],
+        "item_id": "1404",
+        "rating": 764.0,
+        "title": "Lone",
+        "title_available": true
+      }
+    ],
+    "recommendations": {
+      "bpr": [
+        {
+          "categories": [
+            "favorite songs",
+            "post-hardcore"
+          ],
+          "hit": false,
+          "item_id": "977",
+          "title": "At the Drive-In",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "abstract",
+            "instrumental",
+            "post-rock"
+          ],
+          "hit": false,
+          "item_id": "1418",
+          "title": "Mogwai",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "art music",
+            "art rock",
+            "coisa de deus"
+          ],
+          "hit": false,
+          "item_id": "1423",
+          "title": "A Silver Mt. Zion",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "154",
+          "title": "Radiohead",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "acoustic",
+            "canadian",
+            "folk"
+          ],
+          "hit": false,
+          "item_id": "2608",
+          "title": "City and Colour",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "experimental",
+            "progressive rock"
+          ],
+          "hit": true,
+          "item_id": "964",
+          "title": "The Mars Volta",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "favorite"
+          ],
+          "hit": false,
+          "item_id": "2593",
+          "title": "Battles",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "electronic",
+            "indie",
+            "shoegaze"
+          ],
+          "hit": false,
+          "item_id": "3411",
+          "title": "M83",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "progressive",
+            "progressive rock",
+            "psychedelic"
+          ],
+          "hit": false,
+          "item_id": "152",
+          "title": "Porcupine Tree",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative rock"
+          ],
+          "hit": false,
+          "item_id": "4208",
+          "title": "Streetlight Manifesto",
+          "title_available": true
+        }
+      ],
+      "content": [
+        {
+          "categories": [
+            "alternative rock",
+            "indie rock"
+          ],
+          "hit": false,
+          "item_id": "5001",
+          "title": "One Night Only",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "indie"
+          ],
+          "hit": false,
+          "item_id": "7183",
+          "title": "Carolina Liar",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "indie",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "9485",
+          "title": "Voxtrot",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "indie",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "6231",
+          "title": "The Perishers",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "electronic",
+            "indie"
+          ],
+          "hit": false,
+          "item_id": "88",
+          "title": "Gorillaz",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "indie"
+          ],
+          "hit": false,
+          "item_id": "156",
+          "title": "VAST",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "indie",
+            "indie rock"
+          ],
+          "hit": false,
+          "item_id": "2532",
+          "title": "Super Furry Animals",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "90s",
+            "alternative",
+            "alternative rock"
+          ],
+          "hit": false,
+          "item_id": "4742",
+          "title": "Ash",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "indie",
+            "indie rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "2614",
+          "title": "Razorlight",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "experimental",
+            "progressive rock"
+          ],
+          "hit": true,
+          "item_id": "964",
+          "title": "The Mars Volta",
+          "title_available": true
+        }
+      ],
+      "itemknn": [
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "154",
+          "title": "Radiohead",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "heavy metal",
+            "metal",
+            "thrash metal"
+          ],
+          "hit": false,
+          "item_id": "707",
+          "title": "Metallica",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "190",
+          "title": "Muse",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "90s",
+            "alternative",
+            "grunge"
+          ],
+          "hit": false,
+          "item_id": "234",
+          "title": "Nirvana",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "indie",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "424",
+          "title": "The Strokes",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "436",
+          "title": "The Smashing Pumpkins",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "65",
+          "title": "Coldplay",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "british",
+            "indie",
+            "indie rock"
+          ],
+          "hit": false,
+          "item_id": "207",
+          "title": "Arctic Monkeys",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "heavy metal",
+            "metal",
+            "nwobhm"
+          ],
+          "hit": false,
+          "item_id": "917",
+          "title": "Iron Maiden",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "classic rock",
+            "hard rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "706",
+          "title": "AC/DC",
+          "title_available": true
+        }
+      ],
+      "popular": [
+        {
+          "categories": [
+            "dance",
+            "electronic",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "89",
+          "title": "Lady Gaga",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "289",
+          "title": "Britney Spears",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "pop",
+            "rnb"
+          ],
+          "hit": false,
+          "item_id": "288",
+          "title": "Rihanna",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "pop",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "300",
+          "title": "Katy Perry",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "67",
+          "title": "Madonna",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "pop",
+            "pop rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "333",
+          "title": "Avril Lavigne",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "292",
+          "title": "Christina Aguilera",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "female vocalists",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "498",
+          "title": "Paramore",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "190",
+          "title": "Muse",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "154",
+          "title": "Radiohead",
+          "title_available": true
+        }
+      ]
+    },
+    "segment": "short",
+    "test_relevant": [
+      {
+        "categories": [
+          "alternative",
+          "experimental",
+          "progressive rock"
+        ],
+        "item_id": "964",
+        "title": "The Mars Volta",
+        "title_available": true
+      }
+    ],
+    "train_interactions": 36,
+    "user_id": "1060"
+  },
+  {
+    "history": [
+      {
+        "categories": [
+          "dance",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "289",
+        "rating": 5479.0,
+        "title": "Britney Spears",
+        "title_available": true
+      },
+      {
+        "categories": [],
+        "item_id": "3491",
+        "rating": 1508.0,
+        "title": "Agnes",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "british",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "352",
+        "rating": 1398.0,
+        "title": "Cheryl Cole",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "female vocalists",
+          "rnb",
+          "soul"
+        ],
+        "item_id": "294",
+        "rating": 1397.0,
+        "title": "Leona Lewis",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "disney",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "325",
+        "rating": 1035.0,
+        "title": "Ashley Tisdale",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "dance",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "292",
+        "rating": 974.0,
+        "title": "Christina Aguilera",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "female vocalists",
+          "latin",
+          "pop"
+        ],
+        "item_id": "701",
+        "rating": 881.0,
+        "title": "Shakira",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "dance",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "465",
+        "rating": 858.0,
+        "title": "Jessica Simpson",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "female vocalists",
+          "italian",
+          "pop"
+        ],
+        "item_id": "641",
+        "rating": 831.0,
+        "title": "Laura Pausini",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "female vocalists",
+          "pop",
+          "pop rock"
+        ],
+        "item_id": "291",
+        "rating": 733.0,
+        "title": "Kelly Clarkson",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "female vocalists",
+          "pop",
+          "rnb"
+        ],
+        "item_id": "257",
+        "rating": 684.0,
+        "title": "Mariah Carey",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "australia",
+          "australian",
+          "pop"
+        ],
+        "item_id": "909",
+        "rating": 633.0,
+        "title": "Delta Goodrem",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "dance",
+          "pop",
+          "rnb"
+        ],
+        "item_id": "288",
+        "rating": 516.0,
+        "title": "Rihanna",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "dance",
+          "electronic",
+          "pop"
+        ],
+        "item_id": "55",
+        "rating": 493.0,
+        "title": "Kylie Minogue",
+        "title_available": true
+      },
+      {
+        "categories": [
+          "disney",
+          "female vocalists",
+          "pop"
+        ],
+        "item_id": "461",
+        "rating": 489.0,
+        "title": "Miley Cyrus",
+        "title_available": true
+      }
+    ],
+    "recommendations": {
+      "bpr": [
+        {
+          "categories": [
+            "dance",
+            "pop",
+            "rnb"
+          ],
+          "hit": true,
+          "item_id": "299",
+          "title": "Jennifer Lopez",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "cahill remix",
+            "dance",
+            "defender"
+          ],
+          "hit": false,
+          "item_id": "4707",
+          "title": "Gabriella Cilmi",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "bass",
+            "club",
+            "dance"
+          ],
+          "hit": false,
+          "item_id": "2498",
+          "title": "Basshunter",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "rnb"
+          ],
+          "hit": false,
+          "item_id": "332",
+          "title": "Kelly Rowland",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "dance pop",
+            "dance-pop"
+          ],
+          "hit": false,
+          "item_id": "2018",
+          "title": "September",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female",
+            "folk",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "786",
+          "title": "Mandy Moore",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "american",
+            "drive",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "305",
+          "title": "Katharine McPhee",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "depre music",
+            "female",
+            "rnb"
+          ],
+          "hit": false,
+          "item_id": "308",
+          "title": "Kat DeLuna",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "american idol",
+            "love",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "304",
+          "title": "David Archuleta",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "electro",
+            "eurobeat",
+            "europe"
+          ],
+          "hit": false,
+          "item_id": "8002",
+          "title": "Сергей Лазарев",
+          "title_available": true
+        }
+      ],
+      "content": [
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "1601",
+          "title": "Anastacia",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalist",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "1580",
+          "title": "Paris Hilton",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "mena",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "359",
+          "title": "Maria Mena",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "pop",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "302",
+          "title": "P!nk",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "2010",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "4767",
+          "title": "Aura Dione",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "disney",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "908",
+          "title": "Vanessa Hudgens",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "dark pop",
+            "female vocalists"
+          ],
+          "hit": false,
+          "item_id": "4814",
+          "title": "Natalia Kills",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "pop",
+            "rnb"
+          ],
+          "hit": false,
+          "item_id": "285",
+          "title": "Janet Jackson",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "2010",
+            "dance",
+            "female artists"
+          ],
+          "hit": false,
+          "item_id": "2990",
+          "title": "Shontelle",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "indie pop",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "3128",
+          "title": "Lenka",
+          "title_available": true
+        }
+      ],
+      "itemknn": [
+        {
+          "categories": [
+            "female vocalists",
+            "pop",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "302",
+          "title": "P!nk",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "pop",
+            "rnb"
+          ],
+          "hit": true,
+          "item_id": "299",
+          "title": "Jennifer Lopez",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "hip-hop",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "306",
+          "title": "Black Eyed Peas",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "cover",
+            "glee",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "679",
+          "title": "Glee Cast",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "disney",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "523",
+          "title": "Lindsay Lohan",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "<3",
+            "pop",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "686",
+          "title": "Selena Gomez & the Scene",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "female vocalists",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "525",
+          "title": "Gwen Stefani",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "pop",
+            "rnb"
+          ],
+          "hit": false,
+          "item_id": "314",
+          "title": "Ciara",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "love",
+            "pop",
+            "sexy"
+          ],
+          "hit": false,
+          "item_id": "544",
+          "title": "Adam Lambert",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "love at first listen",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "528",
+          "title": "Pixie Lott",
+          "title_available": true
+        }
+      ],
+      "popular": [
+        {
+          "categories": [
+            "british",
+            "classic rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "227",
+          "title": "The Beatles",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "female vocalists",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "498",
+          "title": "Paramore",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "190",
+          "title": "Muse",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "154",
+          "title": "Radiohead",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "alternative rock",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "65",
+          "title": "Coldplay",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative",
+            "indie",
+            "indie rock"
+          ],
+          "hit": false,
+          "item_id": "229",
+          "title": "The Killers",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "dance",
+            "hip-hop",
+            "pop"
+          ],
+          "hit": false,
+          "item_id": "306",
+          "title": "Black Eyed Peas",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "female vocalists",
+            "pop",
+            "pop rock"
+          ],
+          "hit": false,
+          "item_id": "302",
+          "title": "P!nk",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "80s",
+            "electronic",
+            "new wave"
+          ],
+          "hit": false,
+          "item_id": "72",
+          "title": "Depeche Mode",
+          "title_available": true
+        },
+        {
+          "categories": [
+            "alternative rock",
+            "nu metal",
+            "rock"
+          ],
+          "hit": false,
+          "item_id": "377",
+          "title": "Linkin Park",
+          "title_available": true
+        }
+      ]
+    },
+    "segment": "long",
+    "test_relevant": [
+      {
+        "categories": [
+          "dance",
+          "pop",
+          "rnb"
+        ],
+        "item_id": "299",
+        "title": "Jennifer Lopez",
+        "title_available": true
+      }
+    ],
+    "train_interactions": 46,
+    "user_id": "1017"
+  }
+]

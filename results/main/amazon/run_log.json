@@ -1,0 +1,111 @@
+{
+  "config": {
+    "bootstrap_samples": 2000,
+    "bpr_iterations": 100,
+    "candidate_pool": 100,
+    "datasets": [
+      "amazon",
+      "lastfm"
+    ],
+    "factors": [
+      20,
+      50,
+      100
+    ],
+    "k": [
+      5,
+      10,
+      20
+    ],
+    "min_interactions": 5,
+    "models": [
+      "popular",
+      "content",
+      "svd",
+      "bpr",
+      "itemknn"
+    ],
+    "neighbors": 50,
+    "positive_threshold": 4.0,
+    "seed": 73,
+    "svd_epochs": 25,
+    "tail_quotas": [
+      0.0,
+      0.2,
+      0.4
+    ]
+  },
+  "dataset": "amazon",
+  "deterministic_files_sha256": {
+    "cases.json": "50445161cc76502df0e80eb78ee38bc2259b044b13beac1d567f5c109c50689a",
+    "data_audit.json": "3fa15a4254dc2d193ac39f85b92dfaf2badbdd2086253cc38ff4f3ac7881086c",
+    "metrics.csv": "1c66d4356ebdc48e88e2fdd792821a3bb6d887477cf8c355655da05050fbaa87",
+    "paired_comparisons.csv": "73ac4731207f4a99e0359295ead6183a87abd94bfc68cbb0b251af74b797d18f",
+    "per_user_metrics.csv": "8fcf47b206494210b469b148609f89f1a45cfd13dd5430ee1474bab973dd324d",
+    "recs.json": "b10cb4cb81767bdf464daaead6e1417a6805d13ad4bba3b058e5dad47a6ee1c6",
+    "split_membership.json": "6069fa121f9d73bfb2473655fa8531571d8485ed9784ca7a0a04acb52a939a84",
+    "validation.csv": "56cb3cb42fb454261dde788995a61268f78c242f21f5be99825457e10731347d"
+  },
+  "elapsed_seconds": 126.5029015999753,
+  "evaluate": true,
+  "models": [
+    "popular",
+    "content",
+    "svd",
+    "bpr",
+    "itemknn"
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "profile": "full",
+  "python": "3.12.16",
+  "selected_factors": {
+    "bpr": 100,
+    "content": null,
+    "itemknn": null,
+    "popular": null,
+    "svd": 100
+  },
+  "sources": {
+    "amazon/Digital_Music_5.json.gz": {
+      "bytes": 19457656,
+      "sha256": "703f60f74bf1967a75cbb3033532172eeb21139d4df04ec5fe44a7eb8d7fde58",
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/categoryFilesSmall/Digital_Music_5.json.gz"
+    },
+    "amazon/meta_Digital_Music.json.gz": {
+      "bytes": 12414214,
+      "sha256": "c044fdd1804a4ff619764f1db47efdc28585d186392e9daf7fd42e3b6bb41559",
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Digital_Music.json.gz"
+    }
+  },
+  "timings": {
+    "bpr": {
+      "fit_seconds": 4.159809599979781,
+      "recommend_seconds": 4.060909499996342
+    },
+    "content": {
+      "fit_seconds": 0.0697520999237895,
+      "recommend_seconds": 7.533412800054066
+    },
+    "itemknn": {
+      "fit_seconds": 0.3461434000637382,
+      "recommend_seconds": 1.231308599933982
+    },
+    "popular": {
+      "fit_seconds": 0.0002367000561207533,
+      "recommend_seconds": 2.5812955000437796
+    },
+    "svd": {
+      "fit_seconds": 1.357017599977553,
+      "recommend_seconds": 4.550743200001307
+    }
+  },
+  "versions": {
+    "implicit": "0.7.3",
+    "matplotlib": "3.10.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scikit-surprise": "1.1.5",
+    "scipy": "1.15.3"
+  }
+}

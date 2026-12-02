@@ -1,0 +1,105 @@
+{
+  "config": {
+    "bootstrap_samples": 2000,
+    "bpr_iterations": 100,
+    "candidate_pool": 100,
+    "datasets": [
+      "amazon",
+      "lastfm"
+    ],
+    "factors": [
+      20,
+      50,
+      100
+    ],
+    "k": [
+      5,
+      10,
+      20
+    ],
+    "min_interactions": 5,
+    "models": [
+      "popular",
+      "content",
+      "svd",
+      "bpr",
+      "itemknn"
+    ],
+    "neighbors": 50,
+    "positive_threshold": 4.0,
+    "seed": 73,
+    "svd_epochs": 25,
+    "tail_quotas": [
+      0.0,
+      0.2,
+      0.4
+    ]
+  },
+  "dataset": "lastfm",
+  "deterministic_files_sha256": {
+    "cases.json": "fa5682a5ec438fb23f4225e4cd55a0d02d3f427caea36d2e57128a7e5265084e",
+    "data_audit.json": "04847b6b50194650e132cd059790d1b948eb8e3171b02286aeebac2d04318aac",
+    "metrics.csv": "3eac7399a6c8736279f54ac1a782e9cd4909343c49f3d1840d5fae8dbb05c26e",
+    "paired_comparisons.csv": "da1fe159d24bfde99f56634db9e4ee4339b8f45d105aba83828fb77bbc100fc0",
+    "per_user_metrics.csv": "18687e646897807999d1d0a1961e0b29634e1b67f8bf59357fc2bfc52fe9693a",
+    "recs.json": "1039ab3d2bc7472eb22dbc4974a7d9f77b0c85b60b118f9f8167ef704b0ea8e7",
+    "split_membership.json": "a1adf22a83a5e4e982847e866c91f17a5dbfdce43a7a940b3269ed092a4de795",
+    "validation.csv": "333a8b9a041b64d8ec36c2ce67c03c03b0e037572eab72c091b1c120421a9255"
+  },
+  "elapsed_seconds": 37.072195500019006,
+  "evaluate": true,
+  "models": [
+    "popular",
+    "content",
+    "bpr",
+    "itemknn"
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "profile": "full",
+  "python": "3.12.16",
+  "selected_factors": {
+    "bpr": 20,
+    "content": null,
+    "itemknn": null,
+    "popular": null
+  },
+  "sources": {
+    "lastfm/README.txt": {
+      "bytes": 4627,
+      "sha256": "6fe5d1e6f67b025fc50cd70883dd1a1ff16c5ff37b5b7abfb33644b83468b209",
+      "url": "https://files.grouplens.org/datasets/hetrec2011/hetrec2011-lastfm-readme.txt"
+    },
+    "lastfm/hetrec2011-lastfm-2k.zip": {
+      "bytes": 2589075,
+      "sha256": "6738f48195667ff03caaab4d32ca9a3133d8cc026b7c3cdaf6ce1010e913c59c",
+      "url": "https://files.grouplens.org/datasets/hetrec2011/hetrec2011-lastfm-2k.zip"
+    }
+  },
+  "timings": {
+    "bpr": {
+      "fit_seconds": 1.2254782000090927,
+      "recommend_seconds": 0.37455780000891536
+    },
+    "content": {
+      "fit_seconds": 0.016980200074613094,
+      "recommend_seconds": 0.54673889989499
+    },
+    "itemknn": {
+      "fit_seconds": 0.2370315999723971,
+      "recommend_seconds": 0.20883979997597635
+    },
+    "popular": {
+      "fit_seconds": 0.00023499992676079273,
+      "recommend_seconds": 0.26991160004399717
+    }
+  },
+  "versions": {
+    "implicit": "0.7.3",
+    "matplotlib": "3.10.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scikit-surprise": "1.1.5",
+    "scipy": "1.15.3"
+  }
+}

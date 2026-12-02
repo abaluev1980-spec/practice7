@@ -1,0 +1,66 @@
+{
+  "case_user_ids": [
+    "1060",
+    "1017"
+  ],
+  "dropped_training_rows": 20976,
+  "duplicates_removed": 0,
+  "feature_audit_final": {
+    "allowed_tag_rows": 53284,
+    "excluded_tag_rows": 133195,
+    "items_without_description": 2739,
+    "items_without_text_vector": 333,
+    "items_without_title": 0,
+    "positive_rows": 69534,
+    "users_without_positive_train": 0,
+    "vocabulary_size": 1658
+  },
+  "feature_audit_validation": {
+    "allowed_tag_rows": 51888,
+    "excluded_tag_rows": 134591,
+    "items_without_description": 2739,
+    "items_without_text_vector": 336,
+    "items_without_title": 0,
+    "positive_rows": 68106,
+    "users_without_positive_train": 0,
+    "vocabulary_size": 1645
+  },
+  "final_train_rows": 69534,
+  "final_train_sparsity": 0.9863218548173887,
+  "minimum_train_interactions": 5,
+  "protocol": "per_user_leave_one_out_validation_and_test",
+  "raw_items": 17632,
+  "raw_rows": 92834,
+  "raw_users": 1892,
+  "segment_cut_train_median": 40.0,
+  "split_rows_before_filter": {
+    "test": 1876,
+    "train": 89082,
+    "validation": 1876
+  },
+  "test_evaluable_users": 1383,
+  "test_excluded": {
+    "total_rows": 493,
+    "unknown_item_rows": 491,
+    "unknown_user_rows": 20
+  },
+  "test_rows": 1383,
+  "test_users_without_known_positive": 0,
+  "train_excluded": {
+    "total_rows": 0,
+    "unknown_item_rows": 0,
+    "unknown_user_rows": 0
+  },
+  "train_items": 2739,
+  "train_rows": 68106,
+  "train_sparsity": 0.9866027589983759,
+  "train_users": 1856,
+  "unique_interactions": 92834,
+  "validation_evaluable_users": 1428,
+  "validation_excluded": {
+    "total_rows": 448,
+    "unknown_item_rows": 447,
+    "unknown_user_rows": 20
+  },
+  "validation_rows": 1428
+}

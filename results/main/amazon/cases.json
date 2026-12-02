@@ -1,0 +1,903 @@
+[
+  {
+    "history": [
+      {
+        "categories": [],
+        "item_id": "B00W6T4UTU",
+        "rating": 5.0,
+        "title": "ASIN B00W6T4UTU",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00KOY9GNO",
+        "rating": 5.0,
+        "title": "ASIN B00KOY9GNO",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00L1SKW8A",
+        "rating": 5.0,
+        "title": "ASIN B00L1SKW8A",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00L8XGT1C",
+        "rating": 5.0,
+        "title": "ASIN B00L8XGT1C",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00TLAM8AU",
+        "rating": 4.0,
+        "title": "ASIN B00TLAM8AU",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00WAKBRMS",
+        "rating": 4.0,
+        "title": "ASIN B00WAKBRMS",
+        "title_available": false
+      }
+    ],
+    "recommendations": {
+      "bpr": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00LI9VM7W",
+          "title": "ASIN B00LI9VM7W",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00UFZYX08",
+          "title": "ASIN B00UFZYX08",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00V8I134A",
+          "title": "ASIN B00V8I134A",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00MXGBY4A",
+          "title": "ASIN B00MXGBY4A",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00382MONS",
+          "title": "ASIN B00382MONS",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B008YHRQS0",
+          "title": "ASIN B008YHRQS0",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00UPAWWBU",
+          "title": "ASIN B00UPAWWBU",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B01F97L79G",
+          "title": "ASIN B01F97L79G",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00P290EFU",
+          "title": "ASIN B00P290EFU",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B013MC1VAK",
+          "title": "ASIN B013MC1VAK",
+          "title_available": false
+        }
+      ],
+      "content": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00O5GA4CE",
+          "title": "ASIN B00O5GA4CE",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B002VGR8TC",
+          "title": "ASIN B002VGR8TC",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004X2NL02",
+          "title": "ASIN B004X2NL02",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004DD041U",
+          "title": "ASIN B004DD041U",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0181SP4US",
+          "title": "ASIN B0181SP4US",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B011JVZ34G",
+          "title": "ASIN B011JVZ34G",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00OUVU2TO",
+          "title": "ASIN B00OUVU2TO",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0018RF2CA",
+          "title": "ASIN B0018RF2CA",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004WW88BK",
+          "title": "ASIN B004WW88BK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B013D1FONK",
+          "title": "ASIN B013D1FONK",
+          "title_available": false
+        }
+      ],
+      "itemknn": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00MXGBY4A",
+          "title": "ASIN B00MXGBY4A",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00QR70Q2W",
+          "title": "ASIN B00QR70Q2W",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00KNTFZQM",
+          "title": "ASIN B00KNTFZQM",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B01DVCFIVY",
+          "title": "ASIN B01DVCFIVY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0098WWEH8",
+          "title": "ASIN B0098WWEH8",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00WO1YR7K",
+          "title": "ASIN B00WO1YR7K",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00OUVU2TO",
+          "title": "ASIN B00OUVU2TO",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00DHQ208Y",
+          "title": "ASIN B00DHQ208Y",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B008H22178",
+          "title": "ASIN B008H22178",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00UP0P4N8",
+          "title": "ASIN B00UP0P4N8",
+          "title_available": false
+        }
+      ],
+      "popular": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00CZF8B68",
+          "title": "ASIN B00CZF8B68",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00BWGHIHY",
+          "title": "ASIN B00BWGHIHY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00EH49FRE",
+          "title": "ASIN B00EH49FRE",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0092MKTWQ",
+          "title": "ASIN B0092MKTWQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00JLJ185C",
+          "title": "ASIN B00JLJ185C",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0170K9UTO",
+          "title": "ASIN B0170K9UTO",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004NYNGTQ",
+          "title": "ASIN B004NYNGTQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00FAEQ22G",
+          "title": "ASIN B00FAEQ22G",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B006Z1XZFK",
+          "title": "ASIN B006Z1XZFK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0059H09DC",
+          "title": "ASIN B0059H09DC",
+          "title_available": false
+        }
+      ],
+      "svd": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0012FFLME",
+          "title": "ASIN B0012FFLME",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "7799420340",
+          "title": "Essential",
+          "title_available": true
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B007JCPELM",
+          "title": "ASIN B007JCPELM",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B005OKUUQK",
+          "title": "ASIN B005OKUUQK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004EKEK7G",
+          "title": "ASIN B004EKEK7G",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B000VWU2NC",
+          "title": "ASIN B000VWU2NC",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00DDHIA1S",
+          "title": "ASIN B00DDHIA1S",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00IQ42HQ2",
+          "title": "ASIN B00IQ42HQ2",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004NYQYWM",
+          "title": "ASIN B004NYQYWM",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001NCKZOU",
+          "title": "ASIN B001NCKZOU",
+          "title_available": false
+        }
+      ]
+    },
+    "segment": "short",
+    "test_relevant": [
+      {
+        "categories": [],
+        "item_id": "B00EFNXOP6",
+        "title": "ASIN B00EFNXOP6",
+        "title_available": false
+      }
+    ],
+    "train_interactions": 6,
+    "user_id": "A13LQXSU90UCWS"
+  },
+  {
+    "history": [
+      {
+        "categories": [],
+        "item_id": "B00GYIW474",
+        "rating": 5.0,
+        "title": "ASIN B00GYIW474",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B0012ELM8W",
+        "rating": 5.0,
+        "title": "ASIN B0012ELM8W",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B001KS96QU",
+        "rating": 5.0,
+        "title": "ASIN B001KS96QU",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B001O8PXV8",
+        "rating": 5.0,
+        "title": "ASIN B001O8PXV8",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B0044AHW1C",
+        "rating": 5.0,
+        "title": "ASIN B0044AHW1C",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B0092MKTL2",
+        "rating": 5.0,
+        "title": "ASIN B0092MKTL2",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00SPF2KT6",
+        "rating": 4.0,
+        "title": "ASIN B00SPF2KT6",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B009VLX8FS",
+        "rating": 4.0,
+        "title": "ASIN B009VLX8FS",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00CZF8B68",
+        "rating": 4.0,
+        "title": "ASIN B00CZF8B68",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B00OIK3SWA",
+        "rating": 3.0,
+        "title": "ASIN B00OIK3SWA",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B003O3MTM2",
+        "rating": 3.0,
+        "title": "ASIN B003O3MTM2",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B0051QU0M6",
+        "rating": 3.0,
+        "title": "ASIN B0051QU0M6",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B004H82676",
+        "rating": 3.0,
+        "title": "ASIN B004H82676",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B008GVTSL2",
+        "rating": 3.0,
+        "title": "ASIN B008GVTSL2",
+        "title_available": false
+      },
+      {
+        "categories": [],
+        "item_id": "B0099G7KDQ",
+        "rating": 3.0,
+        "title": "ASIN B0099G7KDQ",
+        "title_available": false
+      }
+    ],
+    "recommendations": {
+      "bpr": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00I0C9QQ4",
+          "title": "ASIN B00I0C9QQ4",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00LPHKKIO",
+          "title": "V(ltd.)",
+          "title_available": true
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0050N8IVA",
+          "title": "ASIN B0050N8IVA",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B009EANE3M",
+          "title": "ASIN B009EANE3M",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001OGLRVK",
+          "title": "ASIN B001OGLRVK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00136Q5PY",
+          "title": "ASIN B00136Q5PY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B006CS7UXO",
+          "title": "Format-",
+          "title_available": true
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00NDA9MLC",
+          "title": "ASIN B00NDA9MLC",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00137KKNQ",
+          "title": "ASIN B00137KKNQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00HNIEQNE",
+          "title": "ASIN B00HNIEQNE",
+          "title_available": false
+        }
+      ],
+      "content": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0011Z3F8M",
+          "title": "ASIN B0011Z3F8M",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B000ZU95CY",
+          "title": "ASIN B000ZU95CY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001MCRY6I",
+          "title": "ASIN B001MCRY6I",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00137IDMQ",
+          "title": "ASIN B00137IDMQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001BKAQPC",
+          "title": "ASIN B001BKAQPC",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001PIYIYK",
+          "title": "ASIN B001PIYIYK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B000QVXR1M",
+          "title": "ASIN B000QVXR1M",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B000SF75AA",
+          "title": "ASIN B000SF75AA",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00SPF2HU8",
+          "title": "ASIN B00SPF2HU8",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00160R70E",
+          "title": "ASIN B00160R70E",
+          "title_available": false
+        }
+      ],
+      "itemknn": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001UQPZJO",
+          "title": "ASIN B001UQPZJO",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001UQS29E",
+          "title": "ASIN B001UQS29E",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00BWGHIHY",
+          "title": "ASIN B00BWGHIHY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00OIK4IBA",
+          "title": "ASIN B00OIK4IBA",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00FP1NNJY",
+          "title": "ASIN B00FP1NNJY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00EOKQBHS",
+          "title": "Katy Perry - Prism (CD+DVD) [Japan CD] TYCI-60004",
+          "title_available": true
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00LWC6P1S",
+          "title": "ASIN B00LWC6P1S",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00JLJ185C",
+          "title": "ASIN B00JLJ185C",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00B0NDF26",
+          "title": "ASIN B00B0NDF26",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00EH49FRE",
+          "title": "ASIN B00EH49FRE",
+          "title_available": false
+        }
+      ],
+      "popular": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00BWGHIHY",
+          "title": "ASIN B00BWGHIHY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00EH49FRE",
+          "title": "ASIN B00EH49FRE",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0092MKTWQ",
+          "title": "ASIN B0092MKTWQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00JLJ185C",
+          "title": "ASIN B00JLJ185C",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0170K9UTO",
+          "title": "ASIN B0170K9UTO",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B004NYNGTQ",
+          "title": "ASIN B004NYNGTQ",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00FAEQ22G",
+          "title": "ASIN B00FAEQ22G",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B006Z1XZFK",
+          "title": "ASIN B006Z1XZFK",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B0059H09DC",
+          "title": "ASIN B0059H09DC",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00GLP4DMO",
+          "title": "ASIN B00GLP4DMO",
+          "title_available": false
+        }
+      ],
+      "svd": [
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B005ES4KRM",
+          "title": "ASIN B005ES4KRM",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B002LHYDF8",
+          "title": "ASIN B002LHYDF8",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00BXGWR56",
+          "title": "ASIN B00BXGWR56",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00122X3D6",
+          "title": "ASIN B00122X3D6",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00TV957BS",
+          "title": "ASIN B00TV957BS",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B000VZDZK6",
+          "title": "ASIN B000VZDZK6",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "7799420340",
+          "title": "Essential",
+          "title_available": true
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B00KT3N8DY",
+          "title": "ASIN B00KT3N8DY",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B015HSUQRG",
+          "title": "ASIN B015HSUQRG",
+          "title_available": false
+        },
+        {
+          "categories": [],
+          "hit": false,
+          "item_id": "B001NKID00",
+          "title": "ASIN B001NKID00",
+          "title_available": false
+        }
+      ]
+    },
+    "segment": "long",
+    "test_relevant": [
+      {
+        "categories": [],
+        "item_id": "B002Q6J8I6",
+        "title": "ASIN B002Q6J8I6",
+        "title_available": false
+      }
+    ],
+    "train_interactions": 16,
+    "user_id": "A17WQ1OXZGPDQ4"
+  }
+]

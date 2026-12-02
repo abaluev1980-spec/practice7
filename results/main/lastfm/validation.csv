@@ -1,0 +1,4 @@
+dataset,model,factors,validation_ndcg_at_10,users
+lastfm,bpr,20,0.1118049143,1428
+lastfm,bpr,50,0.0956792198,1428
+lastfm,bpr,100,0.0968179334,1428

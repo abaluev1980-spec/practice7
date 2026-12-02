@@ -1,0 +1,15 @@
+{
+  "seed": 73,
+  "datasets": ["amazon", "lastfm"],
+  "models": ["popular", "content", "svd", "bpr", "itemknn"],
+  "k": [5, 10, 20],
+  "min_interactions": 5,
+  "positive_threshold": 4.0,
+  "factors": [20, 50, 100],
+  "svd_epochs": 25,
+  "bpr_iterations": 100,
+  "neighbors": 50,
+  "bootstrap_samples": 2000,
+  "tail_quotas": [0.0, 0.2, 0.4],
+  "candidate_pool": 100
+}

@@ -1,0 +1,51 @@
+{
+  "config": {
+    "bootstrap_samples": 2000,
+    "bpr_iterations": 100,
+    "candidate_pool": 100,
+    "datasets": [
+      "amazon",
+      "lastfm"
+    ],
+    "factors": [
+      20,
+      50,
+      100
+    ],
+    "k": [
+      5,
+      10,
+      20
+    ],
+    "min_interactions": 5,
+    "models": [
+      "popular",
+      "content",
+      "svd",
+      "bpr",
+      "itemknn"
+    ],
+    "neighbors": 50,
+    "positive_threshold": 4.0,
+    "seed": 73,
+    "svd_epochs": 25,
+    "tail_quotas": [
+      0.0,
+      0.2,
+      0.4
+    ]
+  },
+  "datasets": [
+    "amazon",
+    "lastfm"
+  ],
+  "evaluate": true,
+  "models": [
+    "popular",
+    "content",
+    "svd",
+    "bpr",
+    "itemknn"
+  ],
+  "profile": "full"
+}

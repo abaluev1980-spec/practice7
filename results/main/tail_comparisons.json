@@ -1,0 +1,12 @@
+{
+  "amazon": {
+    "ndcg10_difference_quota04_minus_bpr": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "lastfm": {
+    "ndcg10_difference_quota04_minus_bpr": -0.001065939185610991,
+    "ci_low": -0.0022921537834472163,
+    "ci_high": 6.487434251084562e-05
+  }
+}

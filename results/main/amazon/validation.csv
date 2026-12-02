@@ -1,0 +1,7 @@
+dataset,model,factors,validation_ndcg_at_10,users
+amazon,svd,20,0.0007697029,778
+amazon,svd,50,0.0003559369,778
+amazon,svd,100,0.0009208214,778
+amazon,bpr,20,0.0132771740,778
+amazon,bpr,50,0.0170248667,778
+amazon,bpr,100,0.0221798942,778
